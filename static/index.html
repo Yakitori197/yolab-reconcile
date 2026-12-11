@@ -1,4 +1,42 @@
 <!doctype html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>帳實核對｜YoLab</title><link rel="icon" href="/static/yolab-logo.png"><link rel="stylesheet" href="/static/app.css"></head>
-<body><header><a class="brand" href="#home"><img src="/static/yolab-logo.png" alt=""><strong>YoLab</strong><span>帳實核對</span></a><label>角色 <select id="role"><option>主管</option><option>倉管</option><option>會計</option></select></label></header>
-<div class="layout"><aside><nav aria-label="主選單"><a href="#home">工作首頁</a><a href="#review">核對總覽</a><a href="#count">庫存盤點</a><a href="#import">匯入資料</a></nav><small>YoLab 工作室</small></aside><main id="app" aria-live="polite">載入中…</main></div><div id="notice" role="status"></div><dialog id="evidence"><button id="dismiss">關閉</button><section></section></dialog><script src="/static/app.js" defer></script><script src="/static/count.js" defer></script></body></html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>帳實核對｜YoLab</title>
+    <link rel="icon" href="/static/yolab-logo.png" />
+    <link rel="stylesheet" href="/static/app.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#home"
+        ><img src="/static/yolab-logo.png" alt="" /><strong>YoLab</strong
+        ><span>帳實核對</span></a
+      ><label
+        >角色
+        <select id="role">
+          <option>主管</option>
+          <option>倉管</option>
+          <option>會計</option>
+        </select></label
+      >
+    </header>
+    <div class="layout">
+      <aside>
+        <nav aria-label="主選單">
+          <a href="#home">工作首頁</a><a href="#review">核對總覽</a
+          ><a href="#count">庫存盤點</a><a href="#import">匯入資料</a>
+        </nav>
+        <small>YoLab 工作室</small>
+      </aside>
+      <main id="app" aria-live="polite">載入中…</main>
+    </div>
+    <div id="notice" role="status"></div>
+    <dialog id="evidence">
+      <button id="dismiss">關閉</button>
+      <section></section>
+    </dialog>
+    <script src="/static/app.js" defer></script>
+    <script src="/static/count.js" defer></script>
+  </body>
+</html>
