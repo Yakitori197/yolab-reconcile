@@ -1,0 +1,6 @@
+[inventory]
+small_difference = 2
+[matching]
+date_window_days = 7
+fee_tolerance = 30
+amount_tolerance = 1

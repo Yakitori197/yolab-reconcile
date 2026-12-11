@@ -1,0 +1,2101 @@
+{
+  "master": {
+    "factory": "星禾試製",
+    "customers": [
+      "科衡傳動工業",
+      "遠杉自動化"
+    ],
+    "suppliers": [
+      "禾弦試製供料所"
+    ],
+    "tax_ids": {
+      "科衡傳動工業": "00000011",
+      "遠杉自動化": "00000022",
+      "禾弦試製供料所": "00000032"
+    },
+    "products": {
+      "RING-042": "星禾精密定位環",
+      "BUSH-018": "星禾耐磨導套"
+    }
+  },
+  "products": {
+    "RING-042": "星禾精密定位環",
+    "BUSH-018": "星禾耐磨導套",
+    "STEEL-006": "星禾鋼材",
+    "WIRE-012": "星禾線材"
+  },
+  "units": {
+    "RING-042": "件",
+    "BUSH-018": "件",
+    "STEEL-006": "公斤",
+    "WIRE-012": "箱"
+  },
+  "as_of": "2026-11-30",
+  "opening": [
+    {
+      "id": "OPEN-01",
+      "location": "原料倉-01",
+      "product": "STEEL-006",
+      "quantity": 380
+    },
+    {
+      "id": "OPEN-02",
+      "location": "原料倉-02",
+      "product": "WIRE-012",
+      "quantity": 481
+    },
+    {
+      "id": "OPEN-03",
+      "location": "原料倉-03",
+      "product": "STEEL-006",
+      "quantity": 378
+    },
+    {
+      "id": "OPEN-04",
+      "location": "原料倉-04",
+      "product": "WIRE-012",
+      "quantity": 556
+    },
+    {
+      "id": "OPEN-05",
+      "location": "原料倉-05",
+      "product": "STEEL-006",
+      "quantity": 348
+    },
+    {
+      "id": "OPEN-06",
+      "location": "原料倉-06",
+      "product": "WIRE-012",
+      "quantity": 357
+    },
+    {
+      "id": "OPEN-07",
+      "location": "原料倉-07",
+      "product": "STEEL-006",
+      "quantity": 340
+    },
+    {
+      "id": "OPEN-08",
+      "location": "原料倉-08",
+      "product": "WIRE-012",
+      "quantity": 531
+    },
+    {
+      "id": "OPEN-09",
+      "location": "原料倉-09",
+      "product": "STEEL-006",
+      "quantity": 536
+    },
+    {
+      "id": "OPEN-10",
+      "location": "原料倉-10",
+      "product": "WIRE-012",
+      "quantity": 394
+    },
+    {
+      "id": "OPEN-11",
+      "location": "原料倉-11",
+      "product": "STEEL-006",
+      "quantity": 500
+    },
+    {
+      "id": "OPEN-12",
+      "location": "原料倉-12",
+      "product": "WIRE-012",
+      "quantity": 592
+    },
+    {
+      "id": "OPEN-13",
+      "location": "原料倉-13",
+      "product": "STEEL-006",
+      "quantity": 596
+    },
+    {
+      "id": "OPEN-14",
+      "location": "原料倉-14",
+      "product": "WIRE-012",
+      "quantity": 499
+    },
+    {
+      "id": "OPEN-15",
+      "location": "半成品倉-01",
+      "product": "RING-042",
+      "quantity": 343
+    },
+    {
+      "id": "OPEN-16",
+      "location": "半成品倉-02",
+      "product": "BUSH-018",
+      "quantity": 502
+    },
+    {
+      "id": "OPEN-17",
+      "location": "半成品倉-03",
+      "product": "RING-042",
+      "quantity": 361
+    },
+    {
+      "id": "OPEN-18",
+      "location": "半成品倉-04",
+      "product": "BUSH-018",
+      "quantity": 368
+    },
+    {
+      "id": "OPEN-19",
+      "location": "半成品倉-05",
+      "product": "RING-042",
+      "quantity": 505
+    },
+    {
+      "id": "OPEN-20",
+      "location": "半成品倉-06",
+      "product": "BUSH-018",
+      "quantity": 579
+    },
+    {
+      "id": "OPEN-21",
+      "location": "半成品倉-07",
+      "product": "RING-042",
+      "quantity": 432
+    },
+    {
+      "id": "OPEN-22",
+      "location": "半成品倉-08",
+      "product": "BUSH-018",
+      "quantity": 442
+    },
+    {
+      "id": "OPEN-23",
+      "location": "半成品倉-09",
+      "product": "RING-042",
+      "quantity": 467
+    },
+    {
+      "id": "OPEN-24",
+      "location": "半成品倉-10",
+      "product": "BUSH-018",
+      "quantity": 593
+    },
+    {
+      "id": "OPEN-25",
+      "location": "半成品倉-11",
+      "product": "RING-042",
+      "quantity": 341
+    },
+    {
+      "id": "OPEN-26",
+      "location": "半成品倉-12",
+      "product": "BUSH-018",
+      "quantity": 593
+    },
+    {
+      "id": "OPEN-27",
+      "location": "半成品倉-13",
+      "product": "RING-042",
+      "quantity": 584
+    },
+    {
+      "id": "OPEN-28",
+      "location": "半成品倉-14",
+      "product": "BUSH-018",
+      "quantity": 456
+    },
+    {
+      "id": "OPEN-29",
+      "location": "成品倉-01",
+      "product": "RING-042",
+      "quantity": 352
+    },
+    {
+      "id": "OPEN-30",
+      "location": "成品倉-02",
+      "product": "BUSH-018",
+      "quantity": 573
+    },
+    {
+      "id": "OPEN-31",
+      "location": "成品倉-03",
+      "product": "RING-042",
+      "quantity": 405
+    },
+    {
+      "id": "OPEN-32",
+      "location": "成品倉-04",
+      "product": "BUSH-018",
+      "quantity": 600
+    },
+    {
+      "id": "OPEN-33",
+      "location": "成品倉-05",
+      "product": "RING-042",
+      "quantity": 557
+    },
+    {
+      "id": "OPEN-34",
+      "location": "成品倉-06",
+      "product": "BUSH-018",
+      "quantity": 451
+    },
+    {
+      "id": "OPEN-35",
+      "location": "成品倉-07",
+      "product": "RING-042",
+      "quantity": 345
+    },
+    {
+      "id": "OPEN-36",
+      "location": "成品倉-08",
+      "product": "BUSH-018",
+      "quantity": 458
+    },
+    {
+      "id": "OPEN-37",
+      "location": "成品倉-09",
+      "product": "RING-042",
+      "quantity": 502
+    },
+    {
+      "id": "OPEN-38",
+      "location": "成品倉-10",
+      "product": "BUSH-018",
+      "quantity": 413
+    },
+    {
+      "id": "OPEN-39",
+      "location": "成品倉-11",
+      "product": "RING-042",
+      "quantity": 319
+    },
+    {
+      "id": "OPEN-40",
+      "location": "成品倉-12",
+      "product": "BUSH-018",
+      "quantity": 586
+    }
+  ],
+  "movements": [
+    {
+      "id": "M-001",
+      "doc": "TX-001",
+      "kind": "生產領料",
+      "location": "原料倉-01",
+      "product": "STEEL-006",
+      "quantity": 17,
+      "date": "2026-11-27",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-002",
+      "doc": "TX-002",
+      "kind": "報廢",
+      "location": "原料倉-01",
+      "product": "STEEL-006",
+      "quantity": 3,
+      "date": "2026-11-13",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-003",
+      "doc": "TX-003",
+      "kind": "生產領料",
+      "location": "原料倉-02",
+      "product": "WIRE-012",
+      "quantity": 8,
+      "date": "2026-11-03",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-004",
+      "doc": "TX-004",
+      "kind": "報廢",
+      "location": "原料倉-02",
+      "product": "WIRE-012",
+      "quantity": 3,
+      "date": "2026-11-14",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-005",
+      "doc": "TX-005",
+      "kind": "生產領料",
+      "location": "原料倉-03",
+      "product": "STEEL-006",
+      "quantity": 7,
+      "date": "2026-11-14",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-006",
+      "doc": "TX-006",
+      "kind": "報廢",
+      "location": "原料倉-03",
+      "product": "STEEL-006",
+      "quantity": 3,
+      "date": "2026-11-17",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-007",
+      "doc": "TX-007",
+      "kind": "生產領料",
+      "location": "原料倉-04",
+      "product": "WIRE-012",
+      "quantity": 12,
+      "date": "2026-11-12",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-008",
+      "doc": "TX-008",
+      "kind": "報廢",
+      "location": "原料倉-04",
+      "product": "WIRE-012",
+      "quantity": 3,
+      "date": "2026-11-13",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-009",
+      "doc": "TX-009",
+      "kind": "生產領料",
+      "location": "原料倉-05",
+      "product": "STEEL-006",
+      "quantity": 5,
+      "date": "2026-11-11",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-010",
+      "doc": "TX-010",
+      "kind": "報廢",
+      "location": "原料倉-05",
+      "product": "STEEL-006",
+      "quantity": 1,
+      "date": "2026-11-26",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-011",
+      "doc": "TX-011",
+      "kind": "生產領料",
+      "location": "原料倉-06",
+      "product": "WIRE-012",
+      "quantity": 3,
+      "date": "2026-11-26",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-012",
+      "doc": "TX-012",
+      "kind": "報廢",
+      "location": "原料倉-06",
+      "product": "WIRE-012",
+      "quantity": 1,
+      "date": "2026-11-09",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-013",
+      "doc": "TX-013",
+      "kind": "生產領料",
+      "location": "原料倉-07",
+      "product": "STEEL-006",
+      "quantity": 8,
+      "date": "2026-11-15",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-014",
+      "doc": "TX-014",
+      "kind": "報廢",
+      "location": "原料倉-07",
+      "product": "STEEL-006",
+      "quantity": 1,
+      "date": "2026-11-23",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-015",
+      "doc": "TX-015",
+      "kind": "生產領料",
+      "location": "原料倉-08",
+      "product": "WIRE-012",
+      "quantity": 18,
+      "date": "2026-11-18",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-016",
+      "doc": "TX-016",
+      "kind": "報廢",
+      "location": "原料倉-08",
+      "product": "WIRE-012",
+      "quantity": 1,
+      "date": "2026-11-16",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-017",
+      "doc": "TX-017",
+      "kind": "生產領料",
+      "location": "原料倉-09",
+      "product": "STEEL-006",
+      "quantity": 15,
+      "date": "2026-11-21",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-018",
+      "doc": "TX-018",
+      "kind": "報廢",
+      "location": "原料倉-09",
+      "product": "STEEL-006",
+      "quantity": 1,
+      "date": "2026-11-01",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-019",
+      "doc": "TX-019",
+      "kind": "生產領料",
+      "location": "原料倉-10",
+      "product": "WIRE-012",
+      "quantity": 3,
+      "date": "2026-11-24",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-020",
+      "doc": "TX-020",
+      "kind": "報廢",
+      "location": "原料倉-10",
+      "product": "WIRE-012",
+      "quantity": 3,
+      "date": "2026-11-01",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-021",
+      "doc": "TX-021",
+      "kind": "生產領料",
+      "location": "原料倉-11",
+      "product": "STEEL-006",
+      "quantity": 9,
+      "date": "2026-11-01",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-022",
+      "doc": "TX-022",
+      "kind": "報廢",
+      "location": "原料倉-11",
+      "product": "STEEL-006",
+      "quantity": 3,
+      "date": "2026-11-18",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-023",
+      "doc": "TX-023",
+      "kind": "生產領料",
+      "location": "原料倉-12",
+      "product": "WIRE-012",
+      "quantity": 2,
+      "date": "2026-11-04",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-024",
+      "doc": "TX-024",
+      "kind": "報廢",
+      "location": "原料倉-12",
+      "product": "WIRE-012",
+      "quantity": 3,
+      "date": "2026-11-18",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-025",
+      "doc": "TX-025",
+      "kind": "生產領料",
+      "location": "原料倉-13",
+      "product": "STEEL-006",
+      "quantity": 16,
+      "date": "2026-11-12",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-026",
+      "doc": "TX-026",
+      "kind": "報廢",
+      "location": "原料倉-13",
+      "product": "STEEL-006",
+      "quantity": 1,
+      "date": "2026-11-07",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-027",
+      "doc": "TX-027",
+      "kind": "生產領料",
+      "location": "原料倉-14",
+      "product": "WIRE-012",
+      "quantity": 8,
+      "date": "2026-11-09",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-028",
+      "doc": "TX-028",
+      "kind": "報廢",
+      "location": "原料倉-14",
+      "product": "WIRE-012",
+      "quantity": 2,
+      "date": "2026-11-13",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-029",
+      "doc": "TX-029",
+      "kind": "成品入庫",
+      "location": "半成品倉-01",
+      "product": "RING-042",
+      "quantity": 10,
+      "date": "2026-11-06",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-030",
+      "doc": "TX-030",
+      "kind": "報廢",
+      "location": "半成品倉-01",
+      "product": "RING-042",
+      "quantity": 2,
+      "date": "2026-11-05",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-031",
+      "doc": "TX-031",
+      "kind": "成品入庫",
+      "location": "半成品倉-02",
+      "product": "BUSH-018",
+      "quantity": 6,
+      "date": "2026-11-19",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-032",
+      "doc": "TX-032",
+      "kind": "報廢",
+      "location": "半成品倉-02",
+      "product": "BUSH-018",
+      "quantity": 3,
+      "date": "2026-11-20",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-033",
+      "doc": "TX-033",
+      "kind": "成品入庫",
+      "location": "半成品倉-03",
+      "product": "RING-042",
+      "quantity": 6,
+      "date": "2026-11-17",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-034",
+      "doc": "TX-034",
+      "kind": "報廢",
+      "location": "半成品倉-03",
+      "product": "RING-042",
+      "quantity": 2,
+      "date": "2026-11-09",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-035",
+      "doc": "TX-035",
+      "kind": "成品入庫",
+      "location": "半成品倉-04",
+      "product": "BUSH-018",
+      "quantity": 3,
+      "date": "2026-11-09",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-036",
+      "doc": "TX-036",
+      "kind": "報廢",
+      "location": "半成品倉-04",
+      "product": "BUSH-018",
+      "quantity": 1,
+      "date": "2026-11-22",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-037",
+      "doc": "TX-037",
+      "kind": "成品入庫",
+      "location": "半成品倉-05",
+      "product": "RING-042",
+      "quantity": 16,
+      "date": "2026-11-23",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-038",
+      "doc": "TX-038",
+      "kind": "報廢",
+      "location": "半成品倉-05",
+      "product": "RING-042",
+      "quantity": 2,
+      "date": "2026-11-19",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-039",
+      "doc": "TX-039",
+      "kind": "成品入庫",
+      "location": "半成品倉-06",
+      "product": "BUSH-018",
+      "quantity": 5,
+      "date": "2026-11-25",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-040",
+      "doc": "TX-040",
+      "kind": "報廢",
+      "location": "半成品倉-06",
+      "product": "BUSH-018",
+      "quantity": 2,
+      "date": "2026-11-15",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-041",
+      "doc": "TX-041",
+      "kind": "成品入庫",
+      "location": "半成品倉-07",
+      "product": "RING-042",
+      "quantity": 5,
+      "date": "2026-11-01",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-042",
+      "doc": "TX-042",
+      "kind": "報廢",
+      "location": "半成品倉-07",
+      "product": "RING-042",
+      "quantity": 2,
+      "date": "2026-11-16",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-043",
+      "doc": "TX-043",
+      "kind": "成品入庫",
+      "location": "半成品倉-08",
+      "product": "BUSH-018",
+      "quantity": 18,
+      "date": "2026-11-02",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-044",
+      "doc": "TX-044",
+      "kind": "報廢",
+      "location": "半成品倉-08",
+      "product": "BUSH-018",
+      "quantity": 2,
+      "date": "2026-11-06",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-045",
+      "doc": "TX-045",
+      "kind": "成品入庫",
+      "location": "半成品倉-09",
+      "product": "RING-042",
+      "quantity": 3,
+      "date": "2026-11-25",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-046",
+      "doc": "TX-046",
+      "kind": "報廢",
+      "location": "半成品倉-09",
+      "product": "RING-042",
+      "quantity": 2,
+      "date": "2026-11-21",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-047",
+      "doc": "TX-047",
+      "kind": "成品入庫",
+      "location": "半成品倉-10",
+      "product": "BUSH-018",
+      "quantity": 11,
+      "date": "2026-11-11",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-048",
+      "doc": "TX-048",
+      "kind": "報廢",
+      "location": "半成品倉-10",
+      "product": "BUSH-018",
+      "quantity": 1,
+      "date": "2026-11-17",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-049",
+      "doc": "TX-049",
+      "kind": "成品入庫",
+      "location": "半成品倉-11",
+      "product": "RING-042",
+      "quantity": 6,
+      "date": "2026-11-09",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-050",
+      "doc": "TX-050",
+      "kind": "報廢",
+      "location": "半成品倉-11",
+      "product": "RING-042",
+      "quantity": 1,
+      "date": "2026-11-21",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-051",
+      "doc": "TX-051",
+      "kind": "成品入庫",
+      "location": "半成品倉-12",
+      "product": "BUSH-018",
+      "quantity": 17,
+      "date": "2026-11-25",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-052",
+      "doc": "TX-052",
+      "kind": "報廢",
+      "location": "半成品倉-12",
+      "product": "BUSH-018",
+      "quantity": 1,
+      "date": "2026-11-12",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-053",
+      "doc": "TX-053",
+      "kind": "成品入庫",
+      "location": "半成品倉-13",
+      "product": "RING-042",
+      "quantity": 5,
+      "date": "2026-11-16",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-054",
+      "doc": "TX-054",
+      "kind": "報廢",
+      "location": "半成品倉-13",
+      "product": "RING-042",
+      "quantity": 3,
+      "date": "2026-11-24",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-055",
+      "doc": "TX-055",
+      "kind": "成品入庫",
+      "location": "半成品倉-14",
+      "product": "BUSH-018",
+      "quantity": 16,
+      "date": "2026-11-05",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-056",
+      "doc": "TX-056",
+      "kind": "報廢",
+      "location": "半成品倉-14",
+      "product": "BUSH-018",
+      "quantity": 3,
+      "date": "2026-11-03",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-057",
+      "doc": "TX-057",
+      "kind": "成品入庫",
+      "location": "成品倉-01",
+      "product": "RING-042",
+      "quantity": 7,
+      "date": "2026-11-12",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-058",
+      "doc": "TX-058",
+      "kind": "報廢",
+      "location": "成品倉-01",
+      "product": "RING-042",
+      "quantity": 2,
+      "date": "2026-11-08",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-059",
+      "doc": "TX-059",
+      "kind": "成品入庫",
+      "location": "成品倉-02",
+      "product": "BUSH-018",
+      "quantity": 14,
+      "date": "2026-11-20",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-060",
+      "doc": "TX-060",
+      "kind": "報廢",
+      "location": "成品倉-02",
+      "product": "BUSH-018",
+      "quantity": 2,
+      "date": "2026-11-21",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-061",
+      "doc": "TX-061",
+      "kind": "成品入庫",
+      "location": "成品倉-03",
+      "product": "RING-042",
+      "quantity": 10,
+      "date": "2026-11-26",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-062",
+      "doc": "TX-062",
+      "kind": "報廢",
+      "location": "成品倉-03",
+      "product": "RING-042",
+      "quantity": 3,
+      "date": "2026-11-15",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-063",
+      "doc": "TX-063",
+      "kind": "成品入庫",
+      "location": "成品倉-04",
+      "product": "BUSH-018",
+      "quantity": 4,
+      "date": "2026-11-06",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-064",
+      "doc": "TX-064",
+      "kind": "報廢",
+      "location": "成品倉-04",
+      "product": "BUSH-018",
+      "quantity": 3,
+      "date": "2026-11-14",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-065",
+      "doc": "TX-065",
+      "kind": "成品入庫",
+      "location": "成品倉-05",
+      "product": "RING-042",
+      "quantity": 3,
+      "date": "2026-11-27",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-066",
+      "doc": "TX-066",
+      "kind": "報廢",
+      "location": "成品倉-05",
+      "product": "RING-042",
+      "quantity": 2,
+      "date": "2026-11-03",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-067",
+      "doc": "TX-067",
+      "kind": "成品入庫",
+      "location": "成品倉-06",
+      "product": "BUSH-018",
+      "quantity": 17,
+      "date": "2026-11-19",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-068",
+      "doc": "TX-068",
+      "kind": "報廢",
+      "location": "成品倉-06",
+      "product": "BUSH-018",
+      "quantity": 1,
+      "date": "2026-11-04",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-069",
+      "doc": "TX-069",
+      "kind": "成品入庫",
+      "location": "成品倉-07",
+      "product": "RING-042",
+      "quantity": 6,
+      "date": "2026-11-10",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-070",
+      "doc": "TX-070",
+      "kind": "報廢",
+      "location": "成品倉-07",
+      "product": "RING-042",
+      "quantity": 3,
+      "date": "2026-11-12",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-071",
+      "doc": "TX-071",
+      "kind": "成品入庫",
+      "location": "成品倉-08",
+      "product": "BUSH-018",
+      "quantity": 12,
+      "date": "2026-11-24",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-072",
+      "doc": "TX-072",
+      "kind": "報廢",
+      "location": "成品倉-08",
+      "product": "BUSH-018",
+      "quantity": 3,
+      "date": "2026-11-04",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-073",
+      "doc": "TX-073",
+      "kind": "成品入庫",
+      "location": "成品倉-09",
+      "product": "RING-042",
+      "quantity": 10,
+      "date": "2026-11-02",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-074",
+      "doc": "TX-074",
+      "kind": "報廢",
+      "location": "成品倉-09",
+      "product": "RING-042",
+      "quantity": 1,
+      "date": "2026-11-04",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-075",
+      "doc": "TX-075",
+      "kind": "成品入庫",
+      "location": "成品倉-10",
+      "product": "BUSH-018",
+      "quantity": 15,
+      "date": "2026-11-16",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-076",
+      "doc": "TX-076",
+      "kind": "報廢",
+      "location": "成品倉-10",
+      "product": "BUSH-018",
+      "quantity": 1,
+      "date": "2026-11-22",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-077",
+      "doc": "TX-077",
+      "kind": "成品入庫",
+      "location": "成品倉-11",
+      "product": "RING-042",
+      "quantity": 12,
+      "date": "2026-11-17",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-078",
+      "doc": "TX-078",
+      "kind": "報廢",
+      "location": "成品倉-11",
+      "product": "RING-042",
+      "quantity": 2,
+      "date": "2026-11-23",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-079",
+      "doc": "TX-079",
+      "kind": "成品入庫",
+      "location": "成品倉-12",
+      "product": "BUSH-018",
+      "quantity": 17,
+      "date": "2026-11-13",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-080",
+      "doc": "TX-080",
+      "kind": "報廢",
+      "location": "成品倉-12",
+      "product": "BUSH-018",
+      "quantity": 3,
+      "date": "2026-11-19",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-081",
+      "doc": "TX-081",
+      "kind": "調出",
+      "location": "半成品倉-09",
+      "product": "RING-042",
+      "quantity": 11,
+      "date": "2026-11-09",
+      "actor": "倉-02",
+      "other": "成品倉-07"
+    },
+    {
+      "id": "M-082",
+      "doc": "TX-082",
+      "kind": "調出",
+      "location": "原料倉-05",
+      "product": "STEEL-006",
+      "quantity": 15,
+      "date": "2026-11-13",
+      "actor": "倉-03",
+      "other": "原料倉-07"
+    },
+    {
+      "id": "M-083",
+      "doc": "TX-082",
+      "kind": "調入",
+      "location": "原料倉-07",
+      "product": "STEEL-006",
+      "quantity": 15,
+      "date": "2026-11-13",
+      "actor": "倉-01",
+      "other": "原料倉-05"
+    },
+    {
+      "id": "M-084",
+      "doc": "TX-084",
+      "kind": "出貨",
+      "location": "半成品倉-10",
+      "product": "BUSH-018",
+      "quantity": 10,
+      "date": "2026-11-19",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-085",
+      "doc": "TX-084",
+      "kind": "出貨",
+      "location": "半成品倉-10",
+      "product": "BUSH-018",
+      "quantity": 10,
+      "date": "2026-11-19",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-086",
+      "doc": "TX-086",
+      "kind": "出貨",
+      "location": "原料倉-13",
+      "product": "STEEL-006",
+      "quantity": 20,
+      "date": "2026-11-19",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-087",
+      "doc": "TX-086",
+      "kind": "出貨",
+      "location": "原料倉-13",
+      "product": "STEEL-006",
+      "quantity": 20,
+      "date": "2026-11-19",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-088",
+      "doc": "GR-01",
+      "kind": "進貨入庫",
+      "location": "原料倉-01",
+      "product": "STEEL-006",
+      "quantity": 90,
+      "date": "2026-11-03",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-089",
+      "doc": "GR-02",
+      "kind": "進貨入庫",
+      "location": "原料倉-02",
+      "product": "WIRE-012",
+      "quantity": 74,
+      "date": "2026-11-04",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-090",
+      "doc": "GR-03",
+      "kind": "進貨入庫",
+      "location": "原料倉-03",
+      "product": "STEEL-006",
+      "quantity": 72,
+      "date": "2026-11-05",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-091",
+      "doc": "GR-04",
+      "kind": "進貨入庫",
+      "location": "原料倉-04",
+      "product": "WIRE-012",
+      "quantity": 66,
+      "date": "2026-11-06",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-092",
+      "doc": "GR-06",
+      "kind": "進貨入庫",
+      "location": "原料倉-06",
+      "product": "WIRE-012",
+      "quantity": 84,
+      "date": "2026-11-08",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-093",
+      "doc": "GR-07",
+      "kind": "進貨入庫",
+      "location": "原料倉-07",
+      "product": "STEEL-006",
+      "quantity": 80,
+      "date": "2026-11-09",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-094",
+      "doc": "OUT-00",
+      "kind": "出貨",
+      "location": "半成品倉-13",
+      "product": "RING-042",
+      "quantity": 25,
+      "date": "2026-11-02",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-095",
+      "doc": "OUT-01",
+      "kind": "出貨",
+      "location": "半成品倉-14",
+      "product": "BUSH-018",
+      "quantity": 16,
+      "date": "2026-11-03",
+      "actor": "倉-03"
+    },
+    {
+      "id": "M-096",
+      "doc": "OUT-02",
+      "kind": "出貨",
+      "location": "成品倉-01",
+      "product": "RING-042",
+      "quantity": 34,
+      "date": "2026-11-04",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-097",
+      "doc": "OUT-03",
+      "kind": "出貨",
+      "location": "成品倉-02",
+      "product": "BUSH-018",
+      "quantity": 31,
+      "date": "2026-11-05",
+      "actor": "倉-02"
+    },
+    {
+      "id": "M-098",
+      "doc": "OUT-04",
+      "kind": "出貨",
+      "location": "成品倉-03",
+      "product": "RING-042",
+      "quantity": 16,
+      "date": "2026-11-06",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-099",
+      "doc": "OUT-05",
+      "kind": "出貨",
+      "location": "成品倉-04",
+      "product": "BUSH-018",
+      "quantity": 39,
+      "date": "2026-11-07",
+      "actor": "倉-04"
+    },
+    {
+      "id": "M-100",
+      "doc": "OUT-06",
+      "kind": "出貨",
+      "location": "成品倉-05",
+      "product": "RING-042",
+      "quantity": 18,
+      "date": "2026-11-08",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-101",
+      "doc": "OUT-07",
+      "kind": "出貨",
+      "location": "成品倉-06",
+      "product": "BUSH-018",
+      "quantity": 22,
+      "date": "2026-11-09",
+      "actor": "倉-01"
+    },
+    {
+      "id": "M-102",
+      "doc": "OUT-08",
+      "kind": "出貨",
+      "location": "成品倉-07",
+      "product": "RING-042",
+      "quantity": 40,
+      "date": "2026-11-10",
+      "actor": "倉-03"
+    }
+  ],
+  "counts": [
+    {
+      "id": "COUNT-01",
+      "location": "原料倉-01",
+      "product": "STEEL-006",
+      "quantity": 450
+    },
+    {
+      "id": "COUNT-02",
+      "location": "原料倉-02",
+      "product": "WIRE-012",
+      "quantity": 544
+    },
+    {
+      "id": "COUNT-03",
+      "location": "原料倉-03",
+      "product": "STEEL-006",
+      "quantity": 440
+    },
+    {
+      "id": "COUNT-04",
+      "location": "原料倉-04",
+      "product": "WIRE-012",
+      "quantity": 607
+    },
+    {
+      "id": "COUNT-05",
+      "location": "原料倉-05",
+      "product": "STEEL-006",
+      "quantity": 338
+    },
+    {
+      "id": "COUNT-06",
+      "location": "原料倉-06",
+      "product": "WIRE-012",
+      "quantity": 437
+    },
+    {
+      "id": "COUNT-07",
+      "location": "原料倉-07",
+      "product": "STEEL-006",
+      "quantity": 415
+    },
+    {
+      "id": "COUNT-08",
+      "location": "原料倉-08",
+      "product": "WIRE-012",
+      "quantity": 512
+    },
+    {
+      "id": "COUNT-09",
+      "location": "原料倉-09",
+      "product": "STEEL-006",
+      "quantity": 520
+    },
+    {
+      "id": "COUNT-10",
+      "location": "原料倉-10",
+      "product": "WIRE-012",
+      "quantity": 387
+    },
+    {
+      "id": "COUNT-11",
+      "location": "原料倉-11",
+      "product": "STEEL-006",
+      "quantity": 488
+    },
+    {
+      "id": "COUNT-12",
+      "location": "原料倉-12",
+      "product": "WIRE-012",
+      "quantity": 587
+    },
+    {
+      "id": "COUNT-13",
+      "location": "原料倉-13",
+      "product": "STEEL-006",
+      "quantity": 556
+    },
+    {
+      "id": "COUNT-14",
+      "location": "原料倉-14",
+      "product": "WIRE-012",
+      "quantity": 489
+    },
+    {
+      "id": "COUNT-15",
+      "location": "半成品倉-01",
+      "product": "RING-042",
+      "quantity": 351
+    },
+    {
+      "id": "COUNT-16",
+      "location": "半成品倉-02",
+      "product": "BUSH-018",
+      "quantity": 505
+    },
+    {
+      "id": "COUNT-17",
+      "location": "半成品倉-03",
+      "product": "RING-042",
+      "quantity": 365
+    },
+    {
+      "id": "COUNT-18",
+      "location": "半成品倉-04",
+      "product": "BUSH-018",
+      "quantity": 370
+    },
+    {
+      "id": "COUNT-19",
+      "location": "半成品倉-05",
+      "product": "RING-042",
+      "quantity": 519
+    },
+    {
+      "id": "COUNT-20",
+      "location": "半成品倉-06",
+      "product": "BUSH-018",
+      "quantity": 582
+    },
+    {
+      "id": "COUNT-21",
+      "location": "半成品倉-07",
+      "product": "RING-042",
+      "quantity": 435
+    },
+    {
+      "id": "COUNT-22",
+      "location": "半成品倉-08",
+      "product": "BUSH-018",
+      "quantity": 458
+    },
+    {
+      "id": "COUNT-23",
+      "location": "半成品倉-09",
+      "product": "RING-042",
+      "quantity": 457
+    },
+    {
+      "id": "COUNT-24",
+      "location": "半成品倉-10",
+      "product": "BUSH-018",
+      "quantity": 593
+    },
+    {
+      "id": "COUNT-25",
+      "location": "半成品倉-11",
+      "product": "RING-042",
+      "quantity": 337
+    },
+    {
+      "id": "COUNT-26",
+      "location": "半成品倉-12",
+      "product": "BUSH-018",
+      "quantity": 609
+    },
+    {
+      "id": "COUNT-27",
+      "location": "半成品倉-13",
+      "product": "RING-042",
+      "quantity": 561
+    },
+    {
+      "id": "COUNT-28",
+      "location": "半成品倉-14",
+      "product": "BUSH-018",
+      "quantity": 453
+    },
+    {
+      "id": "COUNT-29",
+      "location": "成品倉-01",
+      "product": "RING-042",
+      "quantity": 323
+    },
+    {
+      "id": "COUNT-30",
+      "location": "成品倉-02",
+      "product": "BUSH-018",
+      "quantity": 554
+    },
+    {
+      "id": "COUNT-31",
+      "location": "成品倉-03",
+      "product": "RING-042",
+      "quantity": 395
+    },
+    {
+      "id": "COUNT-32",
+      "location": "成品倉-04",
+      "product": "BUSH-018",
+      "quantity": 562
+    },
+    {
+      "id": "COUNT-33",
+      "location": "成品倉-05",
+      "product": "RING-042",
+      "quantity": 535
+    },
+    {
+      "id": "COUNT-34",
+      "location": "成品倉-06",
+      "product": "BUSH-018",
+      "quantity": 445
+    },
+    {
+      "id": "COUNT-35",
+      "location": "成品倉-07",
+      "product": "RING-042",
+      "quantity": 319
+    },
+    {
+      "id": "COUNT-36",
+      "location": "成品倉-08",
+      "product": "BUSH-018",
+      "quantity": 467
+    },
+    {
+      "id": "COUNT-37",
+      "location": "成品倉-09",
+      "product": "RING-042",
+      "quantity": 511
+    },
+    {
+      "id": "COUNT-38",
+      "location": "成品倉-10",
+      "product": "BUSH-018",
+      "quantity": 427
+    },
+    {
+      "id": "COUNT-39",
+      "location": "成品倉-11",
+      "product": "RING-042",
+      "quantity": 329
+    },
+    {
+      "id": "COUNT-40",
+      "location": "成品倉-12",
+      "product": "BUSH-018",
+      "quantity": 600
+    }
+  ],
+  "purchase_orders": [
+    {
+      "partner": "禾弦試製供料所",
+      "product": "STEEL-006",
+      "date": "2026-11-03",
+      "id": "PO-01",
+      "quantity": 90,
+      "price": 80
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "WIRE-012",
+      "date": "2026-11-04",
+      "id": "PO-02",
+      "quantity": 74,
+      "price": 120
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "STEEL-006",
+      "date": "2026-11-05",
+      "id": "PO-03",
+      "quantity": 76,
+      "price": 100
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "WIRE-012",
+      "date": "2026-11-06",
+      "id": "PO-04",
+      "quantity": 66,
+      "price": 160
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "STEEL-006",
+      "date": "2026-11-07",
+      "id": "PO-05",
+      "quantity": 68,
+      "price": 60
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "STEEL-006",
+      "date": "2026-11-09",
+      "id": "PO-07",
+      "quantity": 80,
+      "price": 160
+    }
+  ],
+  "receipts": [
+    {
+      "partner": "禾弦試製供料所",
+      "product": "STEEL-006",
+      "date": "2026-11-03",
+      "id": "GR-01",
+      "po": "PO-01",
+      "movement": "M-088",
+      "quantity": 90
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "WIRE-012",
+      "date": "2026-11-04",
+      "id": "GR-02",
+      "po": "PO-02",
+      "movement": "M-089",
+      "quantity": 74
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "STEEL-006",
+      "date": "2026-11-05",
+      "id": "GR-03",
+      "po": "PO-03",
+      "movement": "M-090",
+      "quantity": 72
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "WIRE-012",
+      "date": "2026-11-06",
+      "id": "GR-04",
+      "po": "PO-04",
+      "movement": "M-091",
+      "quantity": 66
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "WIRE-012",
+      "date": "2026-11-08",
+      "id": "GR-06",
+      "po": "",
+      "movement": "M-092",
+      "quantity": 84
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "STEEL-006",
+      "date": "2026-11-09",
+      "id": "GR-07",
+      "po": "PO-07",
+      "movement": "M-093",
+      "quantity": 80
+    }
+  ],
+  "supplier_invoices": [
+    {
+      "partner": "禾弦試製供料所",
+      "product": "STEEL-006",
+      "date": "2026-11-03",
+      "id": "AP-01",
+      "po": "PO-01",
+      "receipt": "GR-01",
+      "quantity": 90,
+      "price": 80,
+      "amount": 7200,
+      "tax": 360,
+      "total": 7560,
+      "number": "VP-01"
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "WIRE-012",
+      "date": "2026-11-04",
+      "id": "AP-02",
+      "po": "PO-02",
+      "receipt": "GR-02",
+      "quantity": 74,
+      "price": 140,
+      "amount": 10360,
+      "tax": 518,
+      "total": 10878,
+      "number": "VP-02"
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "STEEL-006",
+      "date": "2026-11-05",
+      "id": "AP-03",
+      "po": "PO-03",
+      "receipt": "GR-03",
+      "quantity": 76,
+      "price": 100,
+      "amount": 7600,
+      "tax": 380,
+      "total": 7980,
+      "number": "VP-03"
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "WIRE-012",
+      "date": "2026-11-06",
+      "id": "AP-04",
+      "po": "PO-04",
+      "receipt": "GR-04",
+      "quantity": 66,
+      "price": 160,
+      "amount": 10560,
+      "tax": 528,
+      "total": 11088,
+      "number": "VP-04"
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "WIRE-012",
+      "date": "2026-11-06",
+      "id": "AP-04-2",
+      "po": "PO-04",
+      "receipt": "GR-04",
+      "quantity": 66,
+      "price": 160,
+      "amount": 10560,
+      "tax": 528,
+      "total": 11088,
+      "number": "VP-04"
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "STEEL-006",
+      "date": "2026-11-07",
+      "id": "AP-05",
+      "po": "PO-05",
+      "receipt": "",
+      "quantity": 68,
+      "price": 60,
+      "amount": 4080,
+      "tax": 204,
+      "total": 4284,
+      "number": "VP-05"
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "WIRE-012",
+      "date": "2026-11-08",
+      "id": "AP-06",
+      "po": "",
+      "receipt": "GR-06",
+      "quantity": 84,
+      "price": 160,
+      "amount": 13440,
+      "tax": 672,
+      "total": 14112,
+      "number": "VP-06"
+    },
+    {
+      "partner": "禾弦試製供料所",
+      "product": "STEEL-006",
+      "date": "2026-11-09",
+      "id": "AP-07",
+      "po": "PO-07",
+      "receipt": "GR-07",
+      "quantity": 80,
+      "price": 160,
+      "amount": 12800,
+      "tax": 650,
+      "total": 13450,
+      "number": "VP-07"
+    }
+  ],
+  "shipments": [
+    {
+      "id": "TX-084",
+      "partner": "科衡傳動工業",
+      "date": "2026-11-19",
+      "product": "BUSH-018",
+      "quantity": 10,
+      "movement": "M-084"
+    },
+    {
+      "id": "TX-086",
+      "partner": "遠杉自動化",
+      "date": "2026-11-19",
+      "product": "STEEL-006",
+      "quantity": 20,
+      "movement": "M-086"
+    },
+    {
+      "id": "OUT-00",
+      "partner": "科衡傳動工業",
+      "date": "2026-11-02",
+      "product": "RING-042",
+      "quantity": 25,
+      "movement": "M-094"
+    },
+    {
+      "id": "OUT-01",
+      "partner": "遠杉自動化",
+      "date": "2026-11-03",
+      "product": "BUSH-018",
+      "quantity": 16,
+      "movement": "M-095"
+    },
+    {
+      "id": "OUT-02",
+      "partner": "科衡傳動工業",
+      "date": "2026-11-04",
+      "product": "RING-042",
+      "quantity": 34,
+      "movement": "M-096"
+    },
+    {
+      "id": "OUT-03",
+      "partner": "遠杉自動化",
+      "date": "2026-11-05",
+      "product": "BUSH-018",
+      "quantity": 31,
+      "movement": "M-097"
+    },
+    {
+      "id": "OUT-04",
+      "partner": "科衡傳動工業",
+      "date": "2026-11-06",
+      "product": "RING-042",
+      "quantity": 16,
+      "movement": "M-098"
+    },
+    {
+      "id": "OUT-05",
+      "partner": "遠杉自動化",
+      "date": "2026-11-07",
+      "product": "BUSH-018",
+      "quantity": 39,
+      "movement": "M-099"
+    },
+    {
+      "id": "OUT-06",
+      "partner": "科衡傳動工業",
+      "date": "2026-11-08",
+      "product": "RING-042",
+      "quantity": 18,
+      "movement": "M-100"
+    },
+    {
+      "id": "OUT-07",
+      "partner": "遠杉自動化",
+      "date": "2026-11-09",
+      "product": "BUSH-018",
+      "quantity": 22,
+      "movement": "M-101"
+    },
+    {
+      "id": "OUT-08",
+      "partner": "科衡傳動工業",
+      "date": "2026-11-10",
+      "product": "RING-042",
+      "quantity": 40,
+      "movement": "M-102"
+    },
+    {
+      "id": "OLD-OUT-35",
+      "partner": "遠杉自動化",
+      "date": "2026-09-26",
+      "product": "RING-042",
+      "quantity": 10,
+      "prior_period": true
+    },
+    {
+      "id": "OLD-OUT-65",
+      "partner": "科衡傳動工業",
+      "date": "2026-08-27",
+      "product": "RING-042",
+      "quantity": 10,
+      "prior_period": true
+    },
+    {
+      "id": "OLD-OUT-95",
+      "partner": "遠杉自動化",
+      "date": "2026-07-28",
+      "product": "RING-042",
+      "quantity": 10,
+      "prior_period": true
+    }
+  ],
+  "customer_invoices": [
+    {
+      "id": "AR-01",
+      "shipment": "TX-084",
+      "date": "2026-11-19",
+      "due": "2026-12-15",
+      "partner": "科衡傳動工業",
+      "product": "BUSH-018",
+      "quantity": 10,
+      "price": 240,
+      "amount": 2400
+    },
+    {
+      "id": "AR-02",
+      "shipment": "TX-086",
+      "date": "2026-11-19",
+      "due": "2026-12-15",
+      "partner": "遠杉自動化",
+      "product": "STEEL-006",
+      "quantity": 20,
+      "price": 120,
+      "amount": 2400
+    },
+    {
+      "id": "AR-03",
+      "shipment": "OUT-00",
+      "date": "2026-11-02",
+      "due": "2026-12-15",
+      "partner": "科衡傳動工業",
+      "product": "RING-042",
+      "quantity": 25,
+      "price": 180,
+      "amount": 4500
+    },
+    {
+      "id": "AR-04",
+      "shipment": "OUT-01",
+      "date": "2026-11-03",
+      "due": "2026-12-15",
+      "partner": "遠杉自動化",
+      "product": "BUSH-018",
+      "quantity": 16,
+      "price": 120,
+      "amount": 1920
+    },
+    {
+      "id": "AR-05",
+      "shipment": "OUT-02",
+      "date": "2026-11-04",
+      "due": "2026-12-15",
+      "partner": "科衡傳動工業",
+      "product": "RING-042",
+      "quantity": 34,
+      "price": 140,
+      "amount": 4760
+    },
+    {
+      "id": "AR-06",
+      "shipment": "OUT-03",
+      "date": "2026-11-05",
+      "due": "2026-12-15",
+      "partner": "遠杉自動化",
+      "product": "BUSH-018",
+      "quantity": 31,
+      "price": 60,
+      "amount": 1860
+    },
+    {
+      "id": "AR-07",
+      "shipment": "OUT-04",
+      "date": "2026-11-06",
+      "due": "2026-12-15",
+      "partner": "科衡傳動工業",
+      "product": "RING-042",
+      "quantity": 16,
+      "price": 120,
+      "amount": 1920
+    },
+    {
+      "id": "AR-08",
+      "shipment": "OUT-05",
+      "date": "2026-11-07",
+      "due": "2026-12-15",
+      "partner": "遠杉自動化",
+      "product": "BUSH-018",
+      "quantity": 39,
+      "price": 60,
+      "amount": 2340
+    },
+    {
+      "id": "AR-09",
+      "shipment": "OUT-06",
+      "date": "2026-11-08",
+      "due": "2026-12-15",
+      "partner": "科衡傳動工業",
+      "product": "RING-042",
+      "quantity": 16,
+      "price": 200,
+      "amount": 3200
+    },
+    {
+      "id": "AR-10",
+      "shipment": "OUT-07",
+      "date": "2026-11-09",
+      "due": "2026-12-15",
+      "partner": "遠杉自動化",
+      "product": "BUSH-018",
+      "quantity": 22,
+      "price": 180,
+      "amount": 3960
+    },
+    {
+      "id": "AR-11",
+      "shipment": "OUT-08",
+      "date": "2026-11-10",
+      "due": "2026-12-15",
+      "partner": "科衡傳動工業",
+      "product": "RING-042",
+      "quantity": 40,
+      "price": 200,
+      "amount": 8000
+    },
+    {
+      "id": "AR-OLD-35",
+      "shipment": "OLD-OUT-35",
+      "date": "2026-09-26",
+      "due": "2026-10-26",
+      "partner": "遠杉自動化",
+      "product": "RING-042",
+      "quantity": 10,
+      "price": 100,
+      "amount": 1000
+    },
+    {
+      "id": "AR-OLD-65",
+      "shipment": "OLD-OUT-65",
+      "date": "2026-08-27",
+      "due": "2026-09-26",
+      "partner": "科衡傳動工業",
+      "product": "RING-042",
+      "quantity": 10,
+      "price": 360,
+      "amount": 3600
+    },
+    {
+      "id": "AR-OLD-95",
+      "shipment": "OLD-OUT-95",
+      "date": "2026-07-28",
+      "due": "2026-08-27",
+      "partner": "遠杉自動化",
+      "product": "RING-042",
+      "quantity": 10,
+      "price": 200,
+      "amount": 2000
+    }
+  ],
+  "bank": [
+    {
+      "日期": "2026-11-30",
+      "摘要": "科衡傳動工業",
+      "存入金額": 6900,
+      "備註": "AR-01 AR-03"
+    },
+    {
+      "日期": "2026-11-30",
+      "摘要": "遠杉自動化",
+      "存入金額": 1200,
+      "備註": "AR-02"
+    },
+    {
+      "日期": "2026-11-30",
+      "摘要": "遠杉自動化",
+      "存入金額": 1900,
+      "備註": "AR-04"
+    },
+    {
+      "日期": "2026-11-30",
+      "摘要": "科衡傳動工業",
+      "存入金額": 4760,
+      "備註": "AR-05"
+    },
+    {
+      "日期": "2026-11-30",
+      "摘要": "遠杉自動化",
+      "存入金額": 1860,
+      "備註": "AR-06"
+    },
+    {
+      "日期": "2026-11-30",
+      "摘要": "科衡傳動工業",
+      "存入金額": 1920,
+      "備註": "AR-07"
+    },
+    {
+      "日期": "2026-11-30",
+      "摘要": "遠杉自動化",
+      "存入金額": 2340,
+      "備註": "AR-08"
+    },
+    {
+      "日期": "2026-11-30",
+      "摘要": "科衡傳動工業",
+      "存入金額": 3200,
+      "備註": "AR-09"
+    },
+    {
+      "日期": "2026-11-30",
+      "摘要": "遠杉自動化",
+      "存入金額": 3960,
+      "備註": "AR-10"
+    },
+    {
+      "日期": "2026-11-30",
+      "摘要": "科衡傳動工業",
+      "存入金額": 8000,
+      "備註": "AR-11"
+    },
+    {
+      "日期": "2026-11-30",
+      "摘要": "待辨識匯款",
+      "存入金額": 777,
+      "備註": ""
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "inventory": {
+    "成品倉-07/RING-042": {
+      "causes": [
+        "b"
+      ],
+      "delta": 11,
+      "recount": 319
+    },
+    "原料倉-05/STEEL-006": {
+      "causes": [
+        "c"
+      ],
+      "delta": 11,
+      "recount": 338
+    },
+    "原料倉-07/STEEL-006": {
+      "causes": [
+        "c"
+      ],
+      "delta": -11,
+      "recount": 415
+    },
+    "半成品倉-11/RING-042": {
+      "causes": [
+        "a"
+      ],
+      "delta": -9,
+      "recount": 337
+    },
+    "半成品倉-10/BUSH-018": {
+      "causes": [
+        "d"
+      ],
+      "delta": 10,
+      "recount": 593
+    },
+    "原料倉-10/WIRE-012": {
+      "causes": [
+        "e"
+      ],
+      "delta": -1,
+      "recount": 388
+    },
+    "成品倉-05/RING-042": {
+      "causes": [
+        "a"
+      ],
+      "delta": -5,
+      "recount": 535
+    },
+    "原料倉-13/STEEL-006": {
+      "causes": [
+        "d",
+        "a"
+      ],
+      "delta": 17,
+      "recount": 556
+    },
+    "成品倉-03/RING-042": {
+      "causes": [
+        "e"
+      ],
+      "delta": -1,
+      "recount": 396
+    }
+  },
+  "events": [
+    {
+      "type": "b",
+      "impacts": {
+        "成品倉-07/RING-042": 11
+      }
+    },
+    {
+      "type": "c",
+      "impacts": {
+        "原料倉-05/STEEL-006": 11,
+        "原料倉-07/STEEL-006": -11
+      }
+    },
+    {
+      "type": "a",
+      "impacts": {
+        "半成品倉-11/RING-042": -9
+      }
+    },
+    {
+      "type": "d",
+      "impacts": {
+        "半成品倉-10/BUSH-018": 10
+      }
+    },
+    {
+      "type": "e",
+      "impacts": {
+        "原料倉-10/WIRE-012": -1
+      }
+    },
+    {
+      "type": "a",
+      "impacts": {
+        "成品倉-05/RING-042": -5
+      }
+    },
+    {
+      "type": "d",
+      "impacts": {
+        "原料倉-13/STEEL-006": 20
+      }
+    },
+    {
+      "type": "a",
+      "impacts": {
+        "原料倉-13/STEEL-006": -3
+      }
+    },
+    {
+      "type": "e",
+      "impacts": {
+        "成品倉-03/RING-042": -1
+      }
+    }
+  ],
+  "financial": [
+    {
+      "type": "f",
+      "items": [
+        "AP-02",
+        "PO-02"
+      ],
+      "quantity": 0,
+      "amount": 1480
+    },
+    {
+      "type": "g",
+      "items": [
+        "AP-03",
+        "GR-03"
+      ],
+      "quantity": 4,
+      "amount": 400
+    },
+    {
+      "type": "r",
+      "items": [
+        "AP-03",
+        "GR-03"
+      ],
+      "quantity": 4,
+      "amount": 400
+    },
+    {
+      "type": "h",
+      "items": [
+        "AP-04",
+        "AP-04-2"
+      ],
+      "quantity": 66,
+      "amount": 11088
+    },
+    {
+      "type": "i",
+      "items": [
+        "AP-05"
+      ],
+      "quantity": 68,
+      "amount": 4284
+    },
+    {
+      "type": "r",
+      "items": [
+        "AP-05"
+      ],
+      "quantity": 68,
+      "amount": 4080
+    },
+    {
+      "type": "j",
+      "items": [
+        "GR-06",
+        "AP-06"
+      ],
+      "quantity": 0,
+      "amount": 0
+    },
+    {
+      "type": "k",
+      "items": [
+        "AP-07"
+      ],
+      "quantity": 0,
+      "amount": 10
+    },
+    {
+      "type": "q",
+      "items": [
+        "TX-084",
+        "AR-01"
+      ],
+      "quantity": 10,
+      "amount": 2400
+    },
+    {
+      "type": "q",
+      "items": [
+        "TX-086",
+        "AR-02"
+      ],
+      "quantity": 20,
+      "amount": 2400
+    },
+    {
+      "type": "q",
+      "items": [
+        "OUT-06",
+        "AR-09"
+      ],
+      "quantity": 2,
+      "amount": 400
+    },
+    {
+      "type": "p",
+      "items": [
+        "AR-OLD-35"
+      ],
+      "quantity": 0,
+      "amount": 1000,
+      "days_overdue": 35
+    },
+    {
+      "type": "p",
+      "items": [
+        "AR-OLD-65"
+      ],
+      "quantity": 0,
+      "amount": 3600,
+      "days_overdue": 65
+    },
+    {
+      "type": "p",
+      "items": [
+        "AR-OLD-95"
+      ],
+      "quantity": 0,
+      "amount": 2000,
+      "days_overdue": 95
+    },
+    {
+      "type": "m",
+      "items": [
+        "AR-01",
+        "AR-03"
+      ],
+      "quantity": 0,
+      "amount": 6900
+    },
+    {
+      "type": "l",
+      "items": [
+        "AR-02"
+      ],
+      "quantity": 0,
+      "amount": 1200
+    },
+    {
+      "type": "n",
+      "items": [
+        "AR-04"
+      ],
+      "quantity": 0,
+      "amount": 20
+    },
+    {
+      "type": "o",
+      "items": [
+        "BANK-11"
+      ],
+      "quantity": 0,
+      "amount": 777
+    }
+  ],
+  "allocations": [
+    {
+      "bank_row": 1,
+      "invoices": [
+        "AR-01",
+        "AR-03"
+      ],
+      "received": 6900,
+      "amounts": [
+        2400,
+        4500
+      ]
+    },
+    {
+      "bank_row": 2,
+      "invoices": [
+        "AR-02"
+      ],
+      "received": 1200,
+      "amounts": [
+        1200
+      ]
+    },
+    {
+      "bank_row": 3,
+      "invoices": [
+        "AR-04"
+      ],
+      "received": 1900,
+      "amounts": [
+        1900
+      ]
+    },
+    {
+      "bank_row": 4,
+      "invoices": [
+        "AR-05"
+      ],
+      "received": 4760,
+      "amounts": [
+        4760
+      ]
+    },
+    {
+      "bank_row": 5,
+      "invoices": [
+        "AR-06"
+      ],
+      "received": 1860,
+      "amounts": [
+        1860
+      ]
+    },
+    {
+      "bank_row": 6,
+      "invoices": [
+        "AR-07"
+      ],
+      "received": 1920,
+      "amounts": [
+        1920
+      ]
+    },
+    {
+      "bank_row": 7,
+      "invoices": [
+        "AR-08"
+      ],
+      "received": 2340,
+      "amounts": [
+        2340
+      ]
+    },
+    {
+      "bank_row": 8,
+      "invoices": [
+        "AR-09"
+      ],
+      "received": 3200,
+      "amounts": [
+        3200
+      ]
+    },
+    {
+      "bank_row": 9,
+      "invoices": [
+        "AR-10"
+      ],
+      "received": 3960,
+      "amounts": [
+        3960
+      ]
+    },
+    {
+      "bank_row": 10,
+      "invoices": [
+        "AR-11"
+      ],
+      "received": 8000,
+      "amounts": [
+        8000
+      ]
+    },
+    {
+      "bank_row": 11,
+      "invoices": [],
+      "received": 777,
+      "amounts": []
+    }
+  ]
+}
