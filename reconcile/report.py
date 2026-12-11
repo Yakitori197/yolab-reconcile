@@ -33,7 +33,8 @@ def workbook(state):
         sheet(section,rows)
     aging=state["aging"]
     bands=next(iter(aging.values()),{})
-    sheet("帳齡",[["客戶",*bands],*[[k,*[v[b] for b in bands]] for k,v in aging.items()]])
+    band_names = [("逾期 91 天以上" if b=="90 天以上" else "逾期 "+b+" 天") if b[0].isdigit() else b for b in bands]
+    sheet("帳齡",[["客戶",*band_names],*[[k,*[v[b] for b in bands]] for k,v in aging.items()]])
     sheet("處理紀錄",[["時間","角色","項目","方式","註記","處理前","處理後"],*[[e["time"],e["actor"],e["item"],e["action"],e["note"],str(e["before"]),str(e["after"])] for e in state["audit"]]])
     sheet("盤點紀錄",[["時間","倉位／料號","上次數量","本次數量","需複數"],*[[e["time"],e["key"],e["before"],e["quantity"],"是" if e["recount"] else "否"] for e in state["count_history"]]])
     stream=BytesIO()

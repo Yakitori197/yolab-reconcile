@@ -20,7 +20,7 @@ function fact(label,value,diff){return '<div class="fact '+(diff?"diff":"")+'"><
 function detail(i){
  const decision=state.decisions[i.id], stock=i.section==="庫存", compare=i.comparison||[], options=state.options[i.section], imp=i.impact;
  const caption=stock?["帳上應有","實盤數量","數量差異"]:i.section==="應收"?["應收金額","配對入帳","未收餘額"]:i.section==="應付"?["核對基準","發票金額","可能多付"]:["比對基準","對照數量","數量差異"];
- let out='<div class="bar"><h2 class="detail-id">'+esc(i.document||i.id)+'</h2>'+badge(i)+'</div><div class="facts">'+fact(caption[0],num(i.expected))+fact(caption[1],num(i.actual))+fact(caption[2],num(i.section==="應收"?imp.amount:i.delta),Boolean(i.delta))+'</div>';
+ let out='<div class="bar"><h2 class="detail-id">'+esc(i.document||i.id)+'</h2>'+badge(i)+'</div><div class="facts">'+fact(caption[0],num(i.expected))+fact(caption[1],num(i.actual))+fact(caption[2],num(i.section==="應收"?imp.amount:i.delta),Boolean(i.delta)&&!i.status_label)+'</div>';
  if(i.method)out+='<p class="muted">配對方式　'+esc(i.method)+'</p>';
  if(i.section==="交叉檢查")out+='<p>'+esc(imp.type)+'　'+(imp.amount==null?"待定價":"NT$"+num(imp.amount))+'</p>';
  out+='<h3>原因與證據</h3>'+i.reasons.map(r=>'<div class="reason"><b>'+esc(r.label)+'</b><div>'+r.evidence.map(ref=>'<button class="ref" data-ref="'+esc(ref)+'">'+esc(ref)+'</button>').join("")+'</div></div>').join("");
