@@ -56,3 +56,9 @@ M2 已通過 Claude Code 驗收。交付標籤 m3-demo，乾淨副本檢查的�
 - 未上傳盤點保存在瀏覽器 localStorage。localhost 或 HTTPS 首次連線後，可用離線快取重開。一般區網 HTTP 請保留已開啟的分頁，離線時關閉後重開未驗證。實體手機未驗證，本機使用隔離 Chrome 模擬手機寬度。
 - 服務重啟或重新匯入會產生新期別。舊暫存不跨期自動套用。不同裝置同時改同一倉位時，較舊的上傳會被拒絕。正式帳務、銀行及訊息服務均未串接。
 - CI 設定 Windows／Ubuntu 的 pytest 與評測，checkout 及 setup-python 使用 v6。尚未推送，僅 CI，未驗證。下一步由 Claude Code 依 m3-demo 獨立驗收。
+
+## M3 複驗 · 2026-12-11 · m3-review-2
+
+依 m3-demo 驗收報告修正 Excel 匯出。處理前與處理後以中文顯示註記、已處理或待複數，首筆處理前顯示「（無）」，重新盤點造成的失效另列原因。兩張紀錄表將 UTC 轉為台灣時間並顯示至秒。畫面紀錄目前沒有時間欄。
+
+tests/test_report.py 透過 API 結案、下載報表並用 openpyxl 檢查處理前後及跨年換日。兩個新增測試在修正前均失敗，修正後 python -m pytest 得 68 passed in 6.58s。python -m reconcile.evaluate 退出 0，逐字比對 m3-demo 的 docs/metrics.md，僅中位數及 P95 更新為 1.882 ms 與 2.562 ms。

@@ -1,7 +1,22 @@
+from datetime import datetime, timedelta, timezone
 from io import BytesIO
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill
 from openpyxl.utils import get_column_letter
+
+TAIWAN_TIME = timezone(timedelta(hours=8))
+
+
+def local_time(timestamp):
+    return datetime.fromisoformat(timestamp).astimezone(TAIWAN_TIME).strftime("%Y-%m-%d %H:%M:%S")
+
+
+def decision_text(decision):
+    if decision is None:
+        return "（無）"
+    status = "已處理" if decision["resolved"] else "待複數"
+    return f"{decision['action']}：{decision['note']}（{status}）"
+
 
 def workbook(state):
     book = Workbook()
@@ -35,8 +50,23 @@ def workbook(state):
     bands=next(iter(aging.values()),{})
     band_names = [("逾期 91 天以上" if b=="90 天以上" else "逾期 "+b+" 天") if b[0].isdigit() else b for b in bands]
     sheet("帳齡",[["客戶",*band_names],*[[k,*[v[b] for b in bands]] for k,v in aging.items()]])
-    sheet("處理紀錄",[["時間","角色","項目","方式","註記","處理前","處理後"],*[[e["time"],e["actor"],e["item"],e["action"],e["note"],str(e["before"]),str(e["after"])] for e in state["audit"]]])
-    sheet("盤點紀錄",[["時間","倉位／料號","上次數量","本次數量","需複數"],*[[e["time"],e["key"],e["before"],e["quantity"],"是" if e["recount"] else "否"] for e in state["count_history"]]])
+    audit_rows = [["時間", "角色", "項目", "方式", "註記", "處理前", "處理後"]]
+    for entry in state["audit"]:
+        after = decision_text(entry["after"])
+        if entry["action"] == "重新盤點" and entry["after"] is None:
+            after = "重新盤點後原處理失效，需重新確認"
+        audit_rows.append([
+            local_time(entry["time"]), entry["actor"], entry["item"], entry["action"],
+            entry["note"], decision_text(entry["before"]), after,
+        ])
+    sheet("處理紀錄", audit_rows)
+    count_rows = [["時間", "倉位／料號", "上次數量", "本次數量", "需複數"]]
+    for entry in state["count_history"]:
+        count_rows.append([
+            local_time(entry["time"]), entry["key"], entry["before"], entry["quantity"],
+            "是" if entry["recount"] else "否",
+        ])
+    sheet("盤點紀錄", count_rows)
     stream=BytesIO()
     book.save(stream)
     return stream.getvalue()
