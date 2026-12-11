@@ -12,7 +12,8 @@ def key(row):
 
 
 def reconcile(data, config=None):
-    limit = (config or rules())["inventory"]["small_difference"]
+    settings = (config or rules())["inventory"]
+    limit = settings["small_difference"]
     book = defaultdict(int)
     sources = defaultdict(list)
     counts = {key(row): row for row in data["counts"]}
@@ -28,7 +29,9 @@ def reconcile(data, config=None):
         if row["kind"] in ("調出", "調入"):
             transfers[row["doc"], row["product"]].append(row)
         if row["kind"] == "出貨":
-            shipments[k, row["date"], row["quantity"]].append(row)
+            shipments[k, ("date", row["date"]), row["quantity"]].append(row)
+            if row.get("doc"):
+                shipments[k, ("doc", row["doc"]), None].append(row)
     delta = {k: counts[k]["quantity"] - book[k] for k in counts}
     hints = defaultdict(list)
 
@@ -48,12 +51,16 @@ def reconcile(data, config=None):
                 k = (loc, product)
                 partners = [p for p, diff in delta.items() if p != k and p[1] == product
                             and diff and diff == -delta.get(k, 0) and p[0] in involved]
-                if partners:
+                destinations = {r["location"] for r in rows if r["kind"] == "調入"}
+                planned = {r["other"] for r in rows if r["kind"] == "調出" and r.get("other")}
+                wrong_bin = loc in destinations.symmetric_difference(planned) and planned and destinations
+                qty_match = any(abs(abs(delta.get(k, 0)) - r["quantity"]) <= settings["transfer_quantity_tolerance"] for r in rows)
+                if partners or wrong_bin or (delta.get(k) and qty_match):
                     suggest(k, "c", refs+[counts[p]["id"] for p in partners])
     for (k, _, qty), rows in shipments.items():
         if len(rows) > 1:
             suggest(k, "d", [r["id"] for r in rows])
-            if 0 < delta.get(k, 0) < qty * (len(rows)-1):
+            if 0 < delta.get(k, 0) < sum(r["quantity"] for r in rows[1:]):
                 suggest(k, "a", [r["id"] for r in rows]+[counts[k]["id"]])
     results = []
     for k in sorted(book.keys() | counts.keys()):
@@ -65,7 +72,7 @@ def reconcile(data, config=None):
         if not count:
             reasons = [dict(code="missing", label="缺少實盤紀錄", evidence=refs)]
         elif not diff:
-            reasons = [dict(code="match", label="帳上數量與盤點相符", evidence=refs)]
+            reasons = [r for r in hints[k] if r["code"]=="d"] or [dict(code="match", label="帳上數量與盤點相符", evidence=refs)]
         else:
             if abs(diff) <= limit:
                 suggest(k, "e", refs)
@@ -76,5 +83,6 @@ def reconcile(data, config=None):
         impact = "待盤點" if diff is None else "短少" if diff < 0 else "多出" if diff else "相符"
         results.append(finding("庫存", "/".join(k), expected, actual, reasons,
                                dict(type=impact, quantity=abs(diff or 0), unit=data["units"][k[1]]),
-                               needs_review=diff is None or (diff != 0 and abs(diff) <= limit)))
+                               needs_review=diff is None or (diff != 0 and abs(diff) <= limit)
+                               or (diff == 0 and reasons[0]["code"]=="d")))
     return results

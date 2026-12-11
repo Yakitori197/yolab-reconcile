@@ -11,7 +11,12 @@ if __name__ == "__main__":
     parser.add_argument("--check", action="store_true", help="驗證資料與服務後離開")
     args = parser.parse_args()
     from reconcile.api import demo_app
-    app = demo_app()
+    from reconcile.core import ConfigError
+    try:
+        app = demo_app()
+    except ConfigError as exc:
+        print(exc, file=sys.stderr)
+        raise SystemExit(1)
     if args.check:
         assert "/api/close" in app.openapi()["paths"]
         print("帳實核對 API 與庫存展示期已就緒。")

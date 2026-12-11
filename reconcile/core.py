@@ -7,11 +7,15 @@ import tomllib
 from .samples import ROOT
 
 
+class ConfigError(ValueError):
+    pass
+
+
 def rules(path=ROOT / "config/rules.toml"):
     try:
         with path.open("rb") as stream:
             config = tomllib.load(stream)
-        for group, keys in {"inventory": ["small_difference"],
+        for group, keys in {"inventory": ["small_difference", "transfer_quantity_tolerance"],
                             "matching": ["date_window_days", "fee_tolerance", "amount_tolerance"]}.items():
             for key in keys:
                 value = config[group][key]
@@ -19,7 +23,8 @@ def rules(path=ROOT / "config/rules.toml"):
                     raise ValueError(f"{group}.{key} 須為非負整數")
         return config
     except (OSError, KeyError, TypeError, ValueError) as exc:
-        raise ValueError(f"核對設定檔錯誤（{path.name}）：{exc}") from exc
+        detail = "請檢查 TOML 語法" if isinstance(exc, tomllib.TOMLDecodeError) else f"請檢查欄位或檔案：{exc}"
+        raise ConfigError(f"核對設定檔錯誤（{path.name}）：{detail}") from exc
 
 
 def finding(section, key, expected, actual, reasons, impact, *, needs_review=False):

@@ -9,7 +9,9 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from time import perf_counter
 
-from .inventory import LABELS, reconcile
+from .inventory import LABELS
+from .finance_metrics import FinanceMetrics
+from .period import analyze
 from .samples import ROOT, save
 
 
@@ -17,6 +19,7 @@ def evaluate(seed, periods):
     totals, hits, classified = Counter(), Counter(), Counter()
     bad, false_alarms, wrong_delta, missing = [], [], [], []
     top = included = multi = multi_all = seconds_count = generated = 0
+    finance = FinanceMetrics()
     elapsed = []
     (ROOT / ".tmp").mkdir(exist_ok=True)
     with TemporaryDirectory(dir=ROOT / ".tmp") as folder:
@@ -29,8 +32,10 @@ def evaluate(seed, periods):
             generated += len(answers["events"]) + len(answers["financial"])
             truth = answers["inventory"]
             start = perf_counter()
-            items = {i["id"]:i for i in reconcile(data)}
+            report = analyze(data)
+            items = {i["id"]:i for i in report["items"] if i["section"]=="庫存"}
             elapsed.append(1000*(perf_counter()-start))
+            finance.score(current,data,answers,report)
             for row in data["opening"]:
                 key = row["location"] + "/" + row["product"]
                 ref = f"{current} {key}"
@@ -59,7 +64,7 @@ def evaluate(seed, periods):
                 if len(causes) > 1:
                     multi += 1
                     multi_all += set(causes).issubset(codes)
-    lines = ["# 庫存盤點評測", "", f"虛構資料、固定測試集。起始 seed {seed}，連續 {periods} 期。",
+    lines = ["# 帳實核對評測", "", f"虛構資料、固定測試集。起始 seed {seed}，連續 {periods} 期。",
              f"全資料產生器植入 {generated} 個異常或特定配對案例。本階段評分 {seconds_count} 個庫存差異項目。",
              "", f"- 庫存有差異卻顯示相符：{len(bad)}", f"- 相符卻標出：{len(false_alarms)}",
              f"- 漏列倉位：{len(missing)}", f"- 數量影響錯誤：{len(wrong_delta)}",
@@ -71,10 +76,12 @@ def evaluate(seed, periods):
         lines.append(f"| {label} | {hits[code]}/{totals[code]} | {classified[code]}/{totals[code]} |")
     for title, entries in (("錯綠",bad), ("誤報",false_alarms), ("漏列",missing), ("數量錯誤",wrong_delta)):
         lines.extend(["", f"逐筆{title}：" + ("、".join(entries) or "無")])
-    lines.extend(["", f"每期庫存核對時間中位數 {statistics.median(elapsed):.3f} ms，"
+    lines.extend(["", f"每期四部分核對時間中位數 {statistics.median(elapsed):.3f} ms，"
                   f"P95 {sorted(elapsed)[math.ceil(.95*periods)-1]:.3f} ms。",
-                  "", "應付、應收、交叉與金融指標於 M2 評測。"])
-    return "\n".join(lines)+"\n", bool(bad or wrong_delta or missing)
+                  ""])
+    financial_lines, failed = finance.render()
+    lines.extend(financial_lines)
+    return "\n".join(lines)+"\n", bool(bad or wrong_delta or missing or failed)
 
 
 def main():
@@ -95,4 +102,9 @@ def main():
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    from .core import ConfigError
+    try:
+        raise SystemExit(main())
+    except ConfigError as exc:
+        print(exc, file=sys.stderr)
+        raise SystemExit(1)

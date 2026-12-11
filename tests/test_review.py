@@ -9,7 +9,7 @@ def test_decisions_and_close():
     original = deepcopy(data)
     client = TestClient(create_app(data))
     items = client.get("/api/review").json()["items"]
-    flagged = sorted((i for i in items if i["status"] != "綠"), key=lambda i: i["status"]=="黃")
+    flagged = sorted((i for i in items if i["status"] != "綠"), key=lambda i: (i["section"]=="庫存",i["status"]=="黃"))
     assert {i["status"] for i in flagged} == {"黃","紅"}
     for i, item in enumerate(flagged):
         assert client.post("/api/close").status_code == 409

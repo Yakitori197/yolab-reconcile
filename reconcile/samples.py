@@ -12,8 +12,15 @@ START = date(2026, 11, 1)
 
 def generate(seed):
     rng = random.Random(seed)
-    with (ROOT / "config/master.toml").open("rb") as stream:
-        master = tomllib.load(stream)
+    from .core import ConfigError
+    try:
+        with (ROOT / "config/master.toml").open("rb") as stream:
+            master = tomllib.load(stream)
+        if (not {"RING-042","BUSH-018"} <= master["products"].keys() or
+                len(master["customers"]) < 2 or not master["suppliers"]):
+            raise ValueError
+    except (OSError,ValueError,KeyError,TypeError,AttributeError) as exc:
+        raise ConfigError("主檔設定檔錯誤（master.toml），請檢查 TOML、品項及交易對象") from exc
     products = {**master["products"], "STEEL-006": "星禾鋼材", "WIRE-012": "星禾線材"}
     units = dict(zip(products, ("件", "件", "公斤", "箱")))
     opening, moves, counts = [], [], []

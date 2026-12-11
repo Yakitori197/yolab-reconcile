@@ -1,5 +1,6 @@
 [inventory]
 small_difference = 2
+transfer_quantity_tolerance = 0
 [matching]
 date_window_days = 7
 fee_tolerance = 30
