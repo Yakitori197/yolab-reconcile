@@ -57,13 +57,16 @@ def receivables(data, config):
 
     aging, overdue_rows = {}, defaultdict(list)
     as_of = date.fromisoformat(data["as_of"])
-    bands = ["0–30","31–60","61–90","90 天以上"]
+    bands = ["1–30","31–60","61–90","90 天以上"]
     for k,r in invoices.items():
         balance = remaining[k]
-        age = max(0,(as_of-date.fromisoformat(r["due"])).days) if r.get("due") else 0
+        days = (as_of-date.fromisoformat(r["due"])).days if r.get("due") else None
+        age = max(0,days or 0)
         partner = r["partner"]
         bucket = bands[(age>30)+(age>60)+(age>90)] if r.get("due") else "缺到期日"
-        aging.setdefault(partner,dict.fromkeys([*bands,"缺到期日"],0))[bucket] += balance
+        if days is not None and days <= 0:
+            bucket = "今日到期" if days==0 else "未到期"
+        aging.setdefault(partner,dict.fromkeys(["未到期","今日到期",*bands,"缺到期日"],0))[bucket] += balance
         linked = [b for b,_,_ in links[k]]
         reasons = []
         if balance and linked:
@@ -76,8 +79,8 @@ def receivables(data, config):
         if balance and age:
             reasons.append(reason("p","逾期未收",r,*linked))
             overdue_rows[partner].append((k,balance,age))
-        if balance and not linked and not age:
-            reasons.append(reason("unpaid","尚無對應入帳",r))
+        if balance and not linked and days is not None and days<=0:
+            reasons.append(reason("unpaid",bucket+"，等待入帳",r))
         if any(multi for _,multi,_ in links[k]):
             reasons.append(reason("m","一筆入帳對多張發票",r,*linked))
         if balance and not r.get("due"):
@@ -89,10 +92,12 @@ def receivables(data, config):
         item = finding("應收","AR/"+k,settlement,settlement-balance,
                        reasons or [reason("match","入帳金額相符",r,*linked)],
                        dict(type="未收餘額",amount=balance,overdue=balance if age else 0),
-                       needs_review=bool(balance and balance<=config["matching"]["fee_tolerance"])
+                       needs_review=bool(balance and (balance<=config["matching"]["fee_tolerance"] or (not linked and not age)))
                        or any(not ex for _,_,ex in links[k]))
         if any(x["code"] in ("arithmetic","tax") for x in reasons):
             item["status"]="紅"
+        if item["status"]=="黃" and balance and not linked and not age:
+            item["status_label"] = "待補到期日" if days is None else bucket
         item.update(document=k, days_overdue=age, comparison=[r,*linked])
         results.append(item)
     drafts = {}
@@ -100,5 +105,5 @@ def receivables(data, config):
         age = max(days for _,_,days in rows)
         template = "escalation" if age>=90 else "followup" if age>=60 else "reminder"
         lines = "\n".join(f"{key}　NT${balance:,}　逾期 {days} 天" for key,balance,days in rows)
-        drafts[partner] = (ROOT/"templates"/f"{template}.txt").read_text(encoding="utf-8").format(lines=lines)
+        drafts[partner] = (ROOT/"templates"/f"{template}.txt").read_text(encoding="utf-8").format(lines=lines,partner=partner,days=age,total=sum(v for _,v,_ in rows))
     return results,allocations,aging,drafts

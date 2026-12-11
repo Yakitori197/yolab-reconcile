@@ -68,6 +68,12 @@ class Review:
                                   before=self.decisions.get(key), after=after, delta=item["delta"]))
             self.decisions[key] = after
 
+    def invalidate(self,key):
+        previous=self.decisions.pop(key)
+        self._log.append(dict(sequence=len(self._log)+1,time=datetime.now(timezone.utc).isoformat(),
+                              actor="倉管",item=key,action="重新盤點",note="盤點更新，需重新確認",
+                              before=previous,after=None,delta=self.items[key]["delta"]))
+
     def close(self):
         with self._lock:
             if any(i["status"] != "綠" and not self.decisions.get(k, {}).get("resolved")

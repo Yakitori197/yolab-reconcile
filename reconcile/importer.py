@@ -74,8 +74,11 @@ def parse_table(table,filename,content,cfg):
     missing = set(REQUIRED[table].split())-set(headers)
     if table=="supplier_invoices" and not ({"tax","total"}<=set(headers) or {"doc_tax","doc_total"}<=set(headers)):
         missing.add("稅額與總計")
-    if missing or len(headers)!=len(set(headers)):
-        raise ValueError("欄位重複或缺漏："+"、".join(sorted(missing)))
+    chinese = {v:k for k,v in cfg["columns"].items() if not k.isascii()}
+    if missing:
+        raise ValueError("缺少欄位："+"、".join(chinese.get(k,k) for k in sorted(missing)))
+    if len(headers)!=len(set(headers)):
+        raise ValueError("表頭有重複欄位，請確認後匯入")
     parsed = []
     for n,values in enumerate(raw[1:],2):
         if not any(x is not None and str(x).strip() for x in values):
@@ -97,7 +100,10 @@ def parse_table(table,filename,content,cfg):
                 if k in REQUIRED[table].split() and k not in ("memo","description") and row[k]=="":
                     raise ValueError
             except (ValueError,InvalidOperation) as exc:
-                raise ValueError(f"第 {n} 列的 {k} 格式錯誤，請確認日期、非負整數或必填值") from exc
+                header = raw[0][headers.index(k)]
+                label = chinese.get(k,k) if header==k else header
+                hint = "請填非負整數" if k in NUMERIC else "請檢查日期或必填內容"
+                raise ValueError(f"第 {n} 列「{label}」格式錯誤，{hint}") from exc
         if table=="movements" and row["kind"] not in SIGNS:
             raise ValueError(f"第 {n} 列異動類型無法辨識")
         parsed.append(row)
